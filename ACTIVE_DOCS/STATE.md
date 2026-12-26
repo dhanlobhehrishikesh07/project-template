@@ -1,23 +1,34 @@
 # Project state
 
+**Project:** <name>
 **Last updated:** YYYY-MM-DD HH:MM
-**Updated by:** [Coding session <PHASE> | Documentation session]
+**Version:** 1
+**Status:** READY
+<!-- Status: READY | IN PROGRESS | INTERRUPTED -->
+**Docs current through:** none
+**Code at:** none
+**Doc lag:** 0
+<!-- Doc lag = number of unfolded notes below. 3+ -> DOC mode forced. 6+ -> coding refused unless user types `force`. -->
+**Audit due:** no
+
+## Goal
+[One or two lines: what the user wants built. Set from the user's `goal:` line.]
 
 ## Current phase
-[Phase N, sub-section X. One or two lines.]
+[Phase N, one or two lines. "none yet" if new.]
 
 ## Last completed work
-[2-3 lines max + pointer to CHANGELOG.md. No detail here.]
+[2-3 lines + pointer to CHANGELOG.md.]
 
-## Tier A notes not yet folded into Tier B
-- [SESSION_YYYY-MM-DD_HHMM_PHASE.md: one-line summary]
-*(none)* if empty
+## Resume point
+*(none. Fill only if Status is not READY: exact file, step, and what remains.)*
 
-## Next planned work
-[Exact next sub-session, with its acceptance check.]
+## Unfolded session notes
+*(none)*
+<!-- one per line: - SESSION_YYYY-MM-DD_HHMM_T001.md: one-line summary -->
 
-## Known open issues
-- [One line each; long detail goes to ROADMAP/CHANGELOG with a pointer]
+## Next task
+[Task ID + title from QUEUE.md.]
 
-## Relevant Tier B docs for current phase
-[Which of README / ROADMAP / CHANGELOG the next coding session should read, and which to skip.]
+## Known issues
+- *(none)*
