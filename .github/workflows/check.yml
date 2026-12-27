@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: templates/v3.0.0
+        working-directory: templates/v3.1.0
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

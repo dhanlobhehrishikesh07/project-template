@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.1.0 (2026-12-27)
+- Added: one-click GitHub update guideline (`GITHUB_UPDATES.md`), also in `guidelines/` for all projects.
+
 ## v3.0.0 (2026-12-27)
 - Added: verification register (sandbox and real-machine proof kept apart), problem register, design file, test baseline.
 - Added: review mode, prompt library, data register, `markets` research annex, CI check.
