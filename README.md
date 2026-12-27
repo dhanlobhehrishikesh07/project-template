@@ -1,0 +1,28 @@
+# Project templates
+
+Versioned templates for running software and research projects with an AI assistant, one small task per session.
+
+**Latest: [v3.0.0](templates/v3.0.0/).** Use it for every new project.
+
+| Version | What it added | Status |
+|---|---|---|
+| [v3.0.0](templates/v3.0.0/) | Verification register, problem register, review mode, prompt library, data register, market research annex | current |
+| [v2.0.0](templates/v2.0.0/) | Automatic work modes, task cards, validator, packer | kept for existing projects |
+| [v1.0.0](templates/v1.0.0/) | Rulebook, tiered documents, starter prompts | kept for existing projects |
+| [v0.1.0](templates/v0.1.0/) | Start file, readme, roadmap, change list | kept for reference |
+
+## Start a project (PowerShell, from the repo folder)
+```powershell
+Compress-Archive templates\v3.0.0\* "$HOME\Downloads\myproject_v001.zip"
+```
+Attach the zip in a new chat and follow [`PROMPTS.md`](templates/v3.0.0/PROMPTS.md).
+
+## Repository layout
+| Path | Contents |
+|---|---|
+| `templates/` | One folder per released version, never edited after release |
+| `registry/PROJECTS.md` | Which project uses which version |
+| `maintenance/` | Repository check |
+| Other top-level template files | The original v2.0.0 copy, left in place; use `templates/` instead |
+
+See [CHANGELOG.md](CHANGELOG.md) and [MAINTAINING.md](MAINTAINING.md).

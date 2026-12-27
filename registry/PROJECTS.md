@@ -9,3 +9,7 @@
 ## Please find later
 
 - [ ] MPSAS template between v0.1.0 and v1.0.0 (a zip with ACTIVE_DOCS, such as MPSAS_STAGE6_T7_CLOSE_PACKAGE.zip)
+
+## For new projects
+
+Use [v3.0.0](../templates/v3.0.0/) and add a row above.
