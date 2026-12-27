@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+*serviceAccount*.json
+client_secret*.json
+*.pem
+*.key
+DATA/raw/*
+!DATA/raw/.gitkeep
+*.zip
+.venv/
