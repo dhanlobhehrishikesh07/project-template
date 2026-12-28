@@ -1,0 +1,4 @@
+#!/bin/sh
+# Warnings only. To block commits, add --strict.
+PY=python3; "$PY" -c "" >/dev/null 2>&1 || PY=python
+"$PY" tools/docguard.py

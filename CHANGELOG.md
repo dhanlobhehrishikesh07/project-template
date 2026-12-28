@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.2.0 (2026-12-28)
+- Added: stale-document check (`tools/docguard.py`), documentation rules, `CLAUDE.md`, Git hook, GitHub check and prompts. Warnings only.
+
 ## v3.1.0 (2026-12-27)
 - Added: one-click GitHub update guideline (`GITHUB_UPDATES.md`), also in `guidelines/` for all projects.
 

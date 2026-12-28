@@ -2,11 +2,12 @@
 
 Versioned templates for running software and research projects with an AI assistant, one small task per session.
 
-**Latest: [v3.1.0](templates/v3.1.0/).** Use it for every new project.
+**Latest: [v3.2.0](templates/v3.2.0/).** Use it for every new project.
 
 | Version | What it added | Status |
 |---|---|---|
-| [v3.1.0](templates/v3.1.0/) | One-click GitHub update guideline | current |
+| [v3.2.0](templates/v3.2.0/) | Stale-document check, documentation rules | current |
+| [v3.1.0](templates/v3.1.0/) | One-click GitHub update guideline | kept for existing projects |
 | [v3.0.0](templates/v3.0.0/) | Verification register, problem register, review mode, prompt library, data register, market research annex | kept for existing projects |
 | [v2.0.0](templates/v2.0.0/) | Automatic work modes, task cards, validator, packer | kept for existing projects |
 | [v1.0.0](templates/v1.0.0/) | Rulebook, tiered documents, starter prompts | kept for existing projects |
@@ -14,12 +15,13 @@ Versioned templates for running software and research projects with an AI assist
 
 ## Start a project (PowerShell, from the repo folder)
 ```powershell
-Compress-Archive templates\v3.1.0\* "$HOME\Downloads\myproject_v001.zip"
+Compress-Archive templates\v3.2.0\* "$HOME\Downloads\myproject_v001.zip"
 ```
-Attach the zip in a new chat and follow [`PROMPTS.md`](templates/v3.1.0/PROMPTS.md).
+Attach the zip in a new chat and follow [`PROMPTS.md`](templates/v3.2.0/PROMPTS.md).
 
 ## Guidelines for all projects
 - [One-click GitHub updates](guidelines/GITHUB_UPDATES.md)
+- [Keeping documents current](guidelines/DOCS_FRESHNESS.md)
 
 ## Repository layout
 | Path | Contents |

@@ -13,4 +13,4 @@
 
 ## For new projects
 
-Use [v3.1.0](../templates/v3.1.0/) and add a row above.
+Use [v3.2.0](../templates/v3.2.0/) and add a row above.
