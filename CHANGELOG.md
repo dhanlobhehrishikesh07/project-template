@@ -1,5 +1,8 @@
 # Changelog
 
+## Audit template v0.2.1, draft (2026-12-30)
+- Added: access rules, `PACK.bat`, `make_update.py`; hashes ignore line endings.
+
 ## Audit template v0.2.0, draft (2026-12-30)
 - Added: registers, depth levels, traceability, expectation audit, simulation lab and run-log packs, baseline script and a checker with tests.
 

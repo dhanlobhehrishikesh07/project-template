@@ -1,6 +1,6 @@
 # MPSAS audit
 
-State: **not started.** Template: [v0.2.0](../../templates/audit/v0.2.0/). Last update: 2026-12-30.
+State: live records are in [MPSAS `audit/`](https://github.com/dhanlobhehrishikesh07/MPSAS/tree/main/audit). Template: [v0.2.1](../../templates/audit/v0.2.1/).
 
 ## Owner decisions
 - Audit records are public and kept in full. Keys, tokens and personal data are never saved.
@@ -22,4 +22,4 @@ It should feel like a living system. Correct files come before higher files per 
 Targets are set per workload (small, mixed, large files).
 
 ## Next
-Copy `audit/` from the template into the MPSAS repository and start A0.
+See `audit/STATE.json` in MPSAS.
