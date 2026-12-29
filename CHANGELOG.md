@@ -1,5 +1,8 @@
 # Changelog
 
+## Audit template v0.1.0, draft (2026-12-30)
+- Added: `templates/audit/`, a session-by-session audit method first used on aux2note, and an audit index with an MPSAS placeholder.
+
 ## v3.2.0 (2026-12-28)
 - Added: stale-document check (`tools/docguard.py`), documentation rules, `CLAUDE.md`, Git hook, GitHub check and prompts. Warnings only.
 

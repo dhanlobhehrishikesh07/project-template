@@ -19,6 +19,9 @@ Compress-Archive templates\v3.2.0\* "$HOME\Downloads\myproject_v001.zip"
 ```
 Attach the zip in a new chat and follow [`PROMPTS.md`](templates/v3.2.0/PROMPTS.md).
 
+## Audit templates (new)
+Session-by-session AI audits of existing projects: see [templates/audit](templates/audit/README.md) and the [audit index](registry/AUDITS.md). First used on aux2note; MPSAS is next.
+
 ## Guidelines for all projects
 - [One-click GitHub updates](guidelines/GITHUB_UPDATES.md)
 - [Keeping documents current](guidelines/DOCS_FRESHNESS.md)
@@ -28,6 +31,8 @@ Attach the zip in a new chat and follow [`PROMPTS.md`](templates/v3.2.0/PROMPTS.
 |---|---|
 | `templates/` | One folder per released version, never edited after release |
 | `registry/PROJECTS.md` | Which project uses which version |
+| `templates/audit/` | Audit templates, versioned on their own |
+| `registry/AUDITS.md` | Audit state of each project |
 | `maintenance/` | Repository check |
 | Other top-level template files | The original v2.0.0 copy, left in place; use `templates/` instead |
 
