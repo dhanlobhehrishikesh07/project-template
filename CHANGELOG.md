@@ -1,5 +1,8 @@
 # Changelog
 
+## Audit template v0.2.0, draft (2026-12-30)
+- Added: registers, depth levels, traceability, expectation audit, simulation lab and run-log packs, baseline script and a checker with tests.
+
 ## Audit template v0.1.0, draft (2026-12-30)
 - Added: `templates/audit/`, a session-by-session audit method first used on aux2note, and an audit index with an MPSAS placeholder.
 
